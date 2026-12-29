@@ -1,4 +1,5 @@
 # Real-Time Video Analytics Pipeline Using YOLOv8, OpenCV and SQL Server
+[![How it works](https://www.gitskins.com/api/badge/diagram?repo=saurabhsunkarwar/realtime-video-analytics-pipeline)](https://www.gitskins.com/saurabhsunkarwar/realtime-video-analytics-pipeline)
 A real-time computer vision pipeline that performs object detection on live video streams, generates structured analytics metadata, and simultaneously stores results in JSON and Microsoft SQL Server for downstream analysis.
 ## 1. Problem Statement
 Manual security monitoring and video surveillance are highly inefficient, error-prone, and scale poorly. Organizations capture thousands of hours of video footage but fail to convert this visual data into structured, actionable business intelligence. 
